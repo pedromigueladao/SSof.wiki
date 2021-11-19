@@ -16,7 +16,7 @@ __Never run potential malicious content in your machine. You must install a VM a
 
 In order to play these challenges and access the scoreboard you have to be connected to the IST VPN. __It is not enough to be on campus.__ You can find the instructions on how to connect to the VPN [here](https://si.tecnico.ulisboa.pt/servicos/redes-e-conetividade/vpn/).
 
-# 2. Virtual Machines
+# 2. Virtual Machines 
 
 __Never run potential malicious content in your machine. You must install a VM as a basic form of sandboxing.__
 
